@@ -1,6 +1,5 @@
 # Constraint_Report
 Continuity Specification
-# Constraint Report
 
 A specification for carrying work between AI chats without losing the decisions behind it.
 
